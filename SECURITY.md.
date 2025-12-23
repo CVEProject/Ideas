@@ -1,0 +1,13 @@
+# Codemod Studio uses ast-grep to match and rewrite code.
+# https://ast-grep.github.io/guide/rule-config.html#rule
+id: replace-console-log
+language: tsx
+rule:
+  pattern: console.log($ARG)
+fix: logger.log($ARG)
+---
+id: replace-console-debug
+language: tsx
+rule:
+  pattern: console.debug($ARG)
+fix: logger.debug($ARG)
